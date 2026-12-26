@@ -1,6 +1,6 @@
 # NAME: Proxy
 # DESCRIPTION: Merged from gfw.list + Global.list, deduplicated against other rule sets
-# TOTAL: 34710
+# TOTAL: 34711
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
 DOMAIN,agb9r0ad.qllfkl.com
@@ -32384,6 +32384,7 @@ DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
 DOMAIN-SUFFIX,welfareconditionality.ac.uk
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,well.ac.uk
 DOMAIN-SUFFIX,wellbeing.ac.uk
 DOMAIN-SUFFIX,wellberes.ru
